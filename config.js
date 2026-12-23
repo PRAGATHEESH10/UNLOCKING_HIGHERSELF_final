@@ -79,6 +79,10 @@ const COURSE = [
             title: "Let go your emotions",
             link: "https://www.youtube.com/watch?v=LwkRxOgmBwI",
           },
+          {
+            title: "Guided_meditation",
+            link: "https://www.youtube.com/watch?v=Wxak--PuOCU",
+          },
         ],
       },
     ],
